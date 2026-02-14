@@ -9,6 +9,8 @@ from .cleaners.duplicates import RemoveDuplicateWords
 from .stopwords import StopWordsRemover
 from .lemmatizer import TextLemmatizer
 from .tokenizer import TextTokenizer
+from .vectorizers.tf_idf import TfidfVectorizerTransformer
+from .vectorizers.word2vec import Word2VecVectorizer
 
 __all__ = [
     'DataPreprocessor',
@@ -21,5 +23,7 @@ __all__ = [
     'RemoveDuplicateWords',
     'StopWordsRemover',
     'TextLemmatizer',
-    'TextTokenizer'
+    'TextTokenizer',
+    'TfidfVectorizerTransformer',
+    'Word2VecVectorizer'
 ]
